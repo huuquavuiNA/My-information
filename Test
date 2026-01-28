@@ -1,13 +1,15 @@
-#name 
-##Lương Thiện Hữu 
-#msv 
-##24ATT118
-#email
-##huuquavui@gmail.com 
-#git 
-##huuquavuiNA
-#trelo 
-##Thiện hữu Lương 
+name Lương Thiện Hữu 
+msv 24ATT118
+email huuquavui@gmail.com 
+git huuquavuiNA
+trelo Thiện hữu Lương 
+
+
+        GIỚI THIỆU VỀ NGÔN NGỮ MARKDOWN (MD)
+Đây là một ngôn ngữ đánh dấu nhẹ với cú pháp văn bản thô,
+giúp việc định dạng văn bản trở nên cực kỳ nhanh chóng mà 
+không cần dùng chuột để nhấn các nút đậm/nghiêng phức tạp.
+
 1. Tiêu đề (Headings)
 Sử dụng ký tự # ở đầu dòng. Số lượng dấu # tương ứng với cấp độ tiêu đề.
 
